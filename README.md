@@ -115,5 +115,5 @@ Lakukan pengujian berikut di lingkungan lokal dan catat hasil aktualnya.
 - Repository ini ditujukan untuk pembelajaran dan pengujian lokal.
 
 ## Repository dan Video Demonstrasi
-- Repository GitHub: [Masukkan URL repository setelah dibuat]
-- Video YouTube (Unlisted): [Masukkan URL video setelah diunggah]
+- Repository GitHub: https://github.com/Erisa0517/PjBL1-buku-tamu.git
+- Video YouTube (Unlisted): https://youtu.be/w_8IqpEI3FQ?si=f3jqOgRfGYDjecVK
